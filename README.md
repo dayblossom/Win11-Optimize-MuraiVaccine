@@ -38,3 +38,36 @@ These are the personal test categories and results currently documented or plann
 * **Browser VSYNC Benchmarks:** Browser VSYNC Benchmarks (using vsynctester.com) & In-Browser Application Tests
 
 *Note: All benchmark plans and test suites listed above are subject to change.*
+
+Archive Log - Completed Tests (Pre-Repo & Initial Setup)
+
+Note: Listed by category regardless of recording order (recording dates do not match YouTube upload dates). Detailed results and environments are documented in each subfolder and the linked YouTube descriptions.
+
+0 HW Benchmarks (AMD 5700X)
+• Complete - Geekbench 7 (Tested as a hardware benchmark reflecting OS scheduling management)
+• Complete - SilverBench (Browser-based benchmark used as a hardware comparison baseline)
+
+1. Browser Benchmarks (AMD 5700X)
+Chrome
+1-5700X- chrome-A
+• Complete - Chrome Single Suite: ① Speedometer 3.1, ② JetStream 3, ③ MotionMark 1.3.2, ④ Kraken 1.1, ⑤ Octane 2.0, ⑥ SunSpider 1.0.2, ⑦ WebXPRT 5, ⑧ Basemark Web 3.0, ⑨ Ares-6 1.0.2
+1-5700X- chrome-B
+• Complete - Chrome Combined Load (1 Browser, 6 Tabs Ascending Order): ① Speedometer 3.1, ② JetStream 3, ④ Kraken 1.1, ⑤ Octane 2.0, ③ MotionMark 1.3.2, ⑥ SunSpider 1.0.2
+• Complete - Chrome Combined Load (1 Browser, 6 Tabs Full Cycle): Ascending (①-②-④-⑤-③-⑥) followed by Descending (⑥-③-⑤-④-②-①)
+
+1-5700X-Firefox-A
+• Complete - Firefox Single Suite: ① Speedometer 3.1, ② JetStream 3, ③ MotionMark 1.3.2, ④ Kraken 1.1, ⑤ Octane 2.0, ⑥ SunSpider 1.0.2 (No combined load test)
+
+1-1230v2-Chrome-A(Intel 1230v2)
+• Complete - Chrome Single Suite: ① Speedometer 3.1
+
+
+2. Browser VSYNC Benchmarks (Jerry's VSYNC Tester)
+
+2-5700X-A Complete - 5700X Chrome Act 1: Single site open phase stability check
+2-5700X-B Complete - 5700X Chrome Act 2: Dual browser simultaneous execution phase check
+2-5700X-C Complete - 5700X Chrome Act 3: Dual browser + Dual PotPlayer (YouTube 4K + VSYNC Tester + 720p local video switched live to 1440p YouTube stream)
+
+2-1230v2-A Complete - 1230v2 Chrome Side Quest: Phase stability check on 144Hz monitor connection
+End of initial baseline log. Subsequent updates follow below.
+
