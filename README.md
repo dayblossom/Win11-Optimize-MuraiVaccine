@@ -75,6 +75,7 @@ These are the personal test categories and results currently documented or plann
 
 ### Upcoming Updates
 * **2-5700X-D** Scheduled (Dec 17) - 5700X Chrome Act 4: 1-hour endurance test with Dual Browser + AIMP2 (YouTube 4K + VSYNC Tester + AIMP2)
+
 <img width="1280" height="718" alt="image" src="https://github.com/user-attachments/assets/0e64888c-2ba0-4280-9e68-8e87529f7523" />
 
 
