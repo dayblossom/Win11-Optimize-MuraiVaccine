@@ -43,7 +43,7 @@ These are the personal test categories and results currently documented or plann
 *Note: Listed by category regardless of recording order (recording dates do not match YouTube upload dates). Detailed results and environments are documented in each subfolder and the linked YouTube descriptions.*
 
 <details>
-<summary><b>[2026-12-15]</b> 0. HW Benchmarks (AMD 5700X) — Geekbench 7, SilverBench <b>[Complete]</b></summary>
+<summary><b>[2026-12-14]</b> 0. HW Benchmarks (AMD 5700X) — Geekbench 7, SilverBench <b>[Complete]</b></summary>
 <br>
 
 - **Complete** - Geekbench 7 (Tested as a hardware benchmark reflecting OS scheduling management)
@@ -52,7 +52,7 @@ These are the personal test categories and results currently documented or plann
 </details>
 
 <details>
-<summary><b>[2026-12-15]</b> 1. Browser Benchmarks (AMD 5700X & Intel 1230v2) — Chrome, Firefox <b>[Complete]</b></summary>
+<summary><b>[2026-12-14]</b> 1. Browser Benchmarks (AMD 5700X & Intel 1230v2) — Chrome, Firefox <b>[Complete]</b></summary>
 <br>
 
 **AMD 5700X - Chrome**
@@ -73,7 +73,7 @@ These are the personal test categories and results currently documented or plann
 </details>
 
 <details>
-<summary><b>[2026-12-15]</b> 2. Browser VSYNC Benchmarks (Jerry's VSYNC Tester) — Act 1 to 3, Side Quest <b>[Complete]</b></summary>
+<summary><b>[2026-12-14]</b> 2. Browser VSYNC Benchmarks (Jerry's VSYNC Tester) — Act 1 to 3, Side Quest <b>[Complete]</b></summary>
 <br>
 
 - **2-5700X-A** Complete - 5700X Chrome Act 1: Single site open phase stability check
