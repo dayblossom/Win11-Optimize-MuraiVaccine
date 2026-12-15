@@ -42,41 +42,57 @@ These are the personal test categories and results currently documented or plann
 ### Archive Log - Completed Tests (Pre-Repo & Initial Setup)
 *Note: Listed by category regardless of recording order (recording dates do not match YouTube upload dates). Detailed results and environments are documented in each subfolder and the linked YouTube descriptions.*
 
-#### 0. HW Benchmarks (AMD 5700X)
-* **Complete** - Geekbench 7 (Tested as a hardware benchmark reflecting OS scheduling management)
-* **Complete** - SilverBench (Browser-based benchmark used as a hardware comparison baseline)
+<details>
+<summary><b>[2026-12-15]</b> 0. HW Benchmarks (AMD 5700X) — Geekbench 7, SilverBench <b>[Complete]</b></summary>
+<br>
 
-#### 1. Browser Benchmarks (AMD 5700X)
-**Chrome**
+- **Complete** - Geekbench 7 (Tested as a hardware benchmark reflecting OS scheduling management)
+- **Complete** - SilverBench (Browser-based benchmark used as a hardware comparison baseline)
 
-* **1-5700X-chrome-A**
-  * **Complete** - Chrome Single Suite: 1. Speedometer 3.1, 2. JetStream 3, 3. MotionMark 1.3.2, 4. Kraken 1.1, 5. Octane 2.0, 6. SunSpider 1.0.2, 7. WebXPRT 5, 8. Basemark Web 3.0, 9. Ares-6 1.0.2
-* **1-5700X-chrome-B**
-  * **Complete** - Chrome Combined Load (1 Browser, 6 Tabs Ascending Order): 1. Speedometer 3.1, 2. JetStream 3, 4. Kraken 1.1, 5. Octane 2.0, 3. MotionMark 1.3.2, 6. SunSpider 1.0.2
-  * **Complete** - Chrome Combined Load (1 Browser, 6 Tabs Full Cycle): Ascending (1-2-4-5-3-6) followed by Descending (6-3-5-4-2-1)
+</details>
 
-**Firefox**
+<details>
+<summary><b>[2026-12-15]</b> 1. Browser Benchmarks (AMD 5700X & Intel 1230v2) — Chrome, Firefox <b>[Complete]</b></summary>
+<br>
 
-* **1-5700X-Firefox-A**
-  * **Complete** - Firefox Single Suite: 1. Speedometer 3.1, 2. JetStream 3, 3. MotionMark 1.3.2, 4. Kraken 1.1, 5. Octane 2.0, 6. SunSpider 1.0.2 (No combined load test)
+**AMD 5700X - Chrome**
+- **1-5700X-chrome-A**
+  - **Complete** - Chrome Single Suite: 1. Speedometer 3.1, 2. JetStream 3, 3. MotionMark 1.3.2, 4. Kraken 1.1, 5. Octane 2.0, 6. SunSpider 1.0.2, 7. WebXPRT 5, 8. Basemark Web 3.0, 9. Ares-6 1.0.2
+- **1-5700X-chrome-B**
+  - **Complete** - Chrome Combined Load (1 Browser, 6 Tabs Ascending Order): 1. Speedometer 3.1, 2. JetStream 3, 4. Kraken 1.1, 5. Octane 2.0, 3. MotionMark 1.3.2, 6. SunSpider 1.0.2
+  - **Complete** - Chrome Combined Load (1 Browser, 6 Tabs Full Cycle): Ascending (1-2-4-5-3-6) followed by Descending (6-3-5-4-2-1)
 
-**Intel 1230v2**
+**AMD 5700X - Firefox**
+- **1-5700X-Firefox-A**
+  - **Complete** - Firefox Single Suite: 1. Speedometer 3.1, 2. JetStream 3, 3. MotionMark 1.3.2, 4. Kraken 1.1, 5. Octane 2.0, 6. SunSpider 1.0.2 (No combined load test)
 
-* **1-1230v2-Chrome-A**
-  * **Complete** - Chrome Single Suite: 1. Speedometer 3.1
+**Intel 1230v2 - Chrome**
+- **1-1230v2-Chrome-A**
+  - **Complete** - Chrome Single Suite: 1. Speedometer 3.1
 
-#### 2. Browser VSYNC Benchmarks (Jerry's VSYNC Tester)
-* **2-5700X-A** Complete - 5700X Chrome Act 1: Single site open phase stability check
-* **2-5700X-B** Complete - 5700X Chrome Act 2: Dual browser simultaneous execution phase check
-* **2-5700X-C** Complete - 5700X Chrome Act 3: Dual browser + Dual PotPlayer (YouTube 4K + VSYNC Tester + 720p local video switched live to 1440p YouTube stream)
-* **2-1230v2-A** Complete - 1230v2 Chrome Side Quest: Phase stability check on 144Hz monitor connection
+</details>
+
+<details>
+<summary><b>[2026-12-15]</b> 2. Browser VSYNC Benchmarks (Jerry's VSYNC Tester) — Act 1 to 3, Side Quest <b>[Complete]</b></summary>
+<br>
+
+- **2-5700X-A** Complete - 5700X Chrome Act 1: Single site open phase stability check
+- **2-5700X-B** Complete - 5700X Chrome Act 2: Dual browser simultaneous execution phase check
+- **2-5700X-C** Complete - 5700X Chrome Act 3: Dual browser + Dual PotPlayer (YouTube 4K + VSYNC Tester + 720p local video switched live to 1440p YouTube stream)
+- **2-1230v2-A** Complete - 1230v2 Chrome Side Quest: Phase stability check on 144Hz monitor connection
+
+</details>
 
 *End of initial baseline log. Subsequent updates follow below.*
 
 ### Upcoming Updates
-* **2-5700X-D** Scheduled (This Wednesday) - 5700X Chrome Act 4: 1-hour endurance test with Dual Browser + AIMP2 (YouTube 4K + VSYNC Tester + AIMP2)
 
+<details open>
+<summary><b>[2026-12-16]</b> 2-5700X-D: 5700X Chrome Act 4 — 1-hour endurance test (Dual Browser + AIMP2) <b>[Scheduled]</b></summary>
+<br>
 
+- **Test Details:** YouTube 4K + VSYNC Tester + AIMP2
 <img width="1280" height="718" alt="image" src="https://github.com/user-attachments/assets/0e64888c-2ba0-4280-9e68-8e87529f7523" />
 
+</details>
 
