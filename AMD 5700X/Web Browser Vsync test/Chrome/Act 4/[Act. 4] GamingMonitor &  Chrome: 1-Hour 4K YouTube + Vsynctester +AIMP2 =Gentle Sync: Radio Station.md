@@ -27,3 +27,5 @@ Playlist Progression: 4K 30fps (~50m) to 4K 30fps (~5m) to 4K 30fps (~5m) to 4K 
 This test was conducted using https://vsynctester.com — thank you to the creator for this great tool.
 
 Note: These timestamps were compiled by spot-checking notable moments observed during the 1-hour capture. A few minor transient spikes (such as brief green shifts) were omitted as they recovered immediately, or may have been missed since the full hour was not monitored continuously at 100% focus.
+
+<img width="1280" height="718" alt="image" src="https://github.com/user-attachments/assets/ac3103b7-58a1-4d03-9714-3d8586f4cbad" />
