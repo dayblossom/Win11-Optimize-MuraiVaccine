@@ -85,7 +85,7 @@ These are the personal test categories and results currently documented or plann
 
 *End of initial baseline log. Subsequent updates follow below.*
 
-<details open>
+<details>
 <summary><b>[2026-12-16]</b> 2-5700X-D: 5700X Chrome Act 4 — 1-hour endurance test (Dual Browser + AIMP2) <b>[Complete]</b></summary>
 <br>
 
@@ -95,6 +95,13 @@ These are the personal test categories and results currently documented or plann
 </details>
 
 ### Upcoming Updates
+
+  - **[Scheduled: 2026-12-23]** 2-5700X-E: 5700X Chrome 1080p 144fps Local Video (Audio On) + VSYNC Tester
+  - **Details:** Dual-window & Split-screen phase stability verification, recorded via OBS at 144fps (Original recordings will be archived in GitHub Releases alongside YouTube upload).
+
+  <img width="1376" height="780" alt="77777777777777" src="https://github.com/user-attachments/assets/bd45efda-24a2-40a4-af19-6ae5275abae4" />
+
+
 
 
 
