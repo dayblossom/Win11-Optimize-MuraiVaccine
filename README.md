@@ -94,7 +94,7 @@ These are the personal test categories and results currently documented or plann
 
 </details>
 
-  - **[complete: 2026-12-23]** 2-5700X-E: 5700X Chrome Act 5 -  1080p 144fps Local Video (Audio On) + VSYNC Tester
+  - **[Complete: 2026-12-23]** 2-5700X-E: 5700X Chrome Act 5 -  1080p 144fps Local Video (Audio On) + VSYNC Tester
   - **Details:** Dual-window phase stability verification, recorded via OBS at 144fps (The original recording will be archived in GitHub Releases alongside the YouTube upload). *(Updated description for clarity)* 
 
   <img width="1376" height="780" alt="77777777777777" src="https://github.com/user-attachments/assets/bd45efda-24a2-40a4-af19-6ae5275abae4" />
