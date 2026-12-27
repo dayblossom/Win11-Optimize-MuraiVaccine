@@ -100,7 +100,14 @@ These are the personal test categories and results currently documented or plann
   <img width="1376" height="780" alt="77777777777777" src="https://github.com/user-attachments/assets/bd45efda-24a2-40a4-af19-6ae5275abae4" />
   https://github.com/dayblossom/Win11-Optimize-MuraiVaccine/releases/tag/5700x-act5
 
+  ### Upcoming Updates
+## Upcoming Updates
+
+* **[Scheduled: 2026-12-30]** Multi-Browser Sync Check (Preview) — 4K YouTube + Local 144fps Video + WebGL Fluid Simulation + VsyncMeter + Real-time Input Overlay (`NohBoard`)
+  * **Details:** Testing phase and input synchronization across multiple simultaneous browser windows. *(Full results and detailed breakdown will follow upon release.)*
+* **Note:** Only 4 active windows were intended for the visible layout, and an extra background window opened during setup went unnoticed—resulting in 5 open windows total. Since it had no noticeable impact on the results, the recording will be uploaded as-is.
+<img width="2559" height="1439" alt="98" src="https://github.com/user-attachments/assets/2a5d1312-ed7e-4e52-b6af-231f2f53f59f" />
+
+
+
   
-
-
-### Upcoming Updates
