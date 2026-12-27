@@ -106,7 +106,7 @@ These are the personal test categories and results currently documented or plann
 * **[Scheduled: 2026-12-30]** Multi-Browser Sync Check (Preview) — 4K YouTube + Local 144fps Video + WebGL Fluid Simulation + VsyncMeter + Real-time Input Overlay (`NohBoard`)
   * **Details:** Testing phase and input synchronization across multiple simultaneous browser windows. *(Full results and detailed breakdown will follow upon release.)*
   * **Note:** Only 4 active browser windows were intended for the visible layout, and an extra background window opened during setup went unnoticed—resulting in 5 open browser windows total. Additionally, the PotPlayer icon visible on the taskbar was left open in the background after checking newly encoded FFmpeg 144fps test files (by codec and audio track) beforehand, which was also only noticed well after stopping the recording. Since neither had any noticeable impact on the results, the recording will be uploaded as-is.
-<img width="2559" height="1439" alt="98" src="https://github.com/user-attachments/assets/2a5d1312-ed7e-4e52-b6af-231f2f53f59f" />
+
 
 
 
