@@ -108,6 +108,11 @@ These are the personal test categories and results currently documented or plann
 
 ## Upcoming Updates
 
+* **[2026-12-29]** TestUFO Multi-Browser Sync Check (Screenshot Only / QHD 2560x1440) — (144Hz, 2ms Scale)
+  * **Details:** Visuals powered by TestUFO (Mark Rejhon / Blur Busters). To strictly respect copyright terms regarding video captures, this entry is shared briefly with a single still frame instead of a video.
+
+  No preview Screenshot
+
 * **[Scheduled: 2026-12-30]** Multi-Browser Sync Check (Preview) — 4K YouTube + Local 144fps Video + WebGL Fluid Simulation + VsyncMeter + Real-time Input Overlay (`NohBoard`)
   * **Details:** Testing phase and input synchronization across multiple simultaneous browser windows. *(Full results and detailed breakdown will follow upon release.)*
   <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/a6d04079-6256-4fc4-b910-991a10157f21" />
