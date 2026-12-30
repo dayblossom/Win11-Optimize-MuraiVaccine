@@ -105,18 +105,19 @@ These are the personal test categories and results currently documented or plann
 
 </details>
 
+**[2026-12-30]** 2-5700X-F: 5700X TestUFO Multi-Browser Sync Check (Screenshot Only / QHD 2560x1440) — (144Hz, 2ms Scale) **[Complete]**
+
+- **Details:** Simultaneous Firefox 162.0.2 (`143.9999 Hz`) & Chrome 159.0.8154.59 Incognito (`144.0000 Hz`) flat 2ms scale VSYNC synchronization captured in a single lossless frame alongside HWiNFO64, MSI Afterburner, Task Manager, and real-time clock. Visuals powered by TestUFO (Mark Rejhon / Blur Busters) in compliance with screenshot guidelines.
+- **Release Archive (Lossless PNG):** <img width="2560" height="1440" alt="stand" src="https://github.com/user-attachments/assets/e08a890f-b317-4a38-8385-ae623b58f9b1" />
+> [!IMPORTANT]
+> The preview image above is compressed by GitHub's web uploader. For accurate **1:1 pixel inspection and zooming**, please download the original lossless PNG file (**`stand.png`**, `387 KB / 397,261 bytes`) from the **[[Release Archive](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine/releases/tag/5700x-testufo-2ms)]**.
+
 
 ## Upcoming Updates
-
-* **[2026-12-29]** TestUFO Multi-Browser Sync Check (Screenshot Only / QHD 2560x1440) — (144Hz, 2ms Scale)
-  * **Details:** Visuals powered by TestUFO (Mark Rejhon / Blur Busters). To strictly respect copyright terms regarding video captures, this entry is shared briefly with a single still frame instead of a video.
-
-  No preview Screenshot
 
 * **[Scheduled: 2026-12-30]** Multi-Browser Sync Check (Preview) — 4K YouTube + Local 144fps Video + WebGL Fluid Simulation + VsyncMeter + Real-time Input Overlay (`NohBoard`)
   * **Details:** Testing phase and input synchronization across multiple simultaneous browser windows. *(Full results and detailed breakdown will follow upon release.)*
   <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/a6d04079-6256-4fc4-b910-991a10157f21" />
-
 
 
 
