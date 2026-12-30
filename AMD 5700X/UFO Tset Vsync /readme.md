@@ -8,7 +8,8 @@
 ### 📥 Download Lossless Original Screenshot
 To prevent web compression artifacts and allow **1600% pixel-level zoom inspection**, the original lossless PNG file (**`stand.png`**, `387 KB / 397,261 bytes`) is hosted in the official GitHub Release:
 
-👉 **[Download Lossless PNG & View Full Notes (Release v2: 5700x-testufo-2ms)](https://github.com)**
+👉 **[Download Lossless PNG & View Full Notes (Release v2: 5700x-testufo-2ms)](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine/releases/tag/5700x-testufo-2ms)**
+
 
 ---
 
