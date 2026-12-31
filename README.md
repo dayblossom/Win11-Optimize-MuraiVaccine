@@ -105,20 +105,29 @@ These are the personal test categories and results currently documented or plann
 
 </details>
 
-**[2026-12-30]** 2-5700X-F: 5700X TestUFO Multi-Browser Sync Check (Screenshot Only / QHD 2560x1440) — (144Hz, 2ms Scale) **[Complete]**
+<details open>
+<summary><b>[2026-12-30]</b> 2-5700X-F: 5700X TestUFO Multi-Browser Sync Check (Screenshot Only / QHD 2560x1440) — (144Hz, 2ms Scale) <b>[Complete]</b></summary>
 
 - **Details:** Simultaneous Firefox 162.0.2 (`143.9999 Hz`) & Chrome 159.0.8154.59 Incognito (`144.0000 Hz`) flat 2ms scale VSYNC synchronization captured in a single lossless frame alongside HWiNFO64, MSI Afterburner, Task Manager, and real-time clock. Visuals powered by TestUFO (Mark Rejhon / Blur Busters) in compliance with screenshot guidelines.
-- **Release Archive (Lossless PNG):** <img width="2560" height="1440" alt="stand" src="https://github.com/user-attachments/assets/e08a890f-b317-4a38-8385-ae623b58f9b1" />
+- **Release Archive (Lossless PNG):**
+  <img width="2560" height="1440" alt="stand" src="https://github.com/user-attachments/assets/e08a890f-b317-4a38-8385-ae623b58f9b1" />
+
 > [!IMPORTANT]
 > The preview image above is compressed by GitHub's web uploader. For accurate **1:1 pixel inspection and zooming**, please download the original lossless PNG file (**`stand.png`**, `387 KB / 397,261 bytes`) from the **[[Release Archive](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine/releases/tag/5700x-testufo-2ms)]**.
 
+</details>
 
-## Upcoming Updates
+<details open>
+<summary><b>[2026-12-31]</b> 2-5700X-G: [Act 6] Act Assemble: 4K YouTube + 144fps Local Play + WebGL + VsyncMeter = Sync Horizon (60fps Teaser) <b>[Complete]</b></summary>
 
-* **[Scheduled: 2026-12-30]** Multi-Browser Sync Check (Preview) — 4K YouTube + Local 144fps Video + WebGL Fluid Simulation + VsyncMeter + Real-time Input Overlay (`NohBoard`)
-  * **Details:** Testing phase and input synchronization across multiple simultaneous browser windows. *(Full results and detailed breakdown will follow upon release.)*
+- **Verification Report:** [View Detailed Telemetry & Notes](./AMD%205700X/Web%20Browser%20Vsync%20test/Chrome/Act%206/%5BAct%206%5D%20Act%20Assemble%3A%204K%20YouTube%20%2B%20144fps%20Local%20Play%20%2B%20WebGL%20%2B%20VsyncMeter%20%3D%20Sync%20Horizon.md)
+- **Key Metrics (Chrome 159.0.8154.59, 4 Separate Instances):**
+  - **VSYNC Lock:** `144.000025 Hz` (`vsyncmark 629`)
+  - **Input & Network Latency:** Local Click `3.50 ms` | Net Ping RTT `11.4 ms` | Total Feel `15.3 ms`
+  - **Multi-Workload:** 4K AV1 YouTube (`3,168 frames`, `5 drops`) + 1080p 144fps Local Loop + RunCell WebGL Fluid + NohBoard OSD
+- **Screenshot:**
   <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/a6d04079-6256-4fc4-b910-991a10157f21" />
 
+</details>
 
-
-  
+## Upcoming Updates
