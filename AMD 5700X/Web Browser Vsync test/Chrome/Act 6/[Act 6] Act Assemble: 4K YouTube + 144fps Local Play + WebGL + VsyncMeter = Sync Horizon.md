@@ -1,4 +1,4 @@
-# [Act 6] Comprehensive Multi-Workload Verification (60fps Teaser)
+# [Act 6] Comprehensive Multi-Workload Verification
 
 <img width="2560" height="1440" alt="111" src="https://github.com/user-attachments/assets/6c984ced-7eab-4d15-8309-9e3cfaa13ba9" />
 
