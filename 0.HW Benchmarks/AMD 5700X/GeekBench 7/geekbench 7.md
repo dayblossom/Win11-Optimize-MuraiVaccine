@@ -1,3 +1,9 @@
+> [!NOTE]
+> **Verification & Documentation Notice**
+> * The YouTube link below is recorded in an **unedited, one-take** format.
+> * The text below is an adapted version of the original YouTube video description, so certain details may have been added or omitted.
+> * Because locating original raw files can be difficult, minor discrepancies in detailed figures may occasionally occur. **The linked YouTube video always serves as the primary source of truth.**
+>
 https://www.youtube.com/watch?v=nP4YT6IxIsc
 
 # AMD Ryzen 7 5700X - Geekbench 7 (7.1.0) Benchmark
