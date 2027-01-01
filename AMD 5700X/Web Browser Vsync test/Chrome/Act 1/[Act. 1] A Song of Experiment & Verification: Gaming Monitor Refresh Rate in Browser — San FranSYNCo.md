@@ -1,3 +1,5 @@
+https://youtu.be/0EmuX_i5A9I
+
 > **Verification and Documentation Notice**
 > This document is a quantitative synchronization archive based on a **one-take, unedited video recording**. The primary verification standard for all telemetry, pacing graphs, and frame timing is the official YouTube video release linked below.
 
@@ -9,7 +11,7 @@
 * **Primary Verification Video:** [[Act. 1] A Song of Experiment & Verification: Gaming Monitor Refresh Rate in Browser — San FranSYNCo](https://youtu.be/0EmuX_i5A9I)
 * **Verification Tool:** [vsynctester.com](https://vsynctester.com "vsynctester.com VSYNC synchronization tester") (Credit to Jerry Jongerius)
 * **Target Synchronization:** **144Hz Native Flatline** (Zero-Drift Frame Pacing)
-
+https://youtu.be/0EmuX_i5A9I
 ---
 
 ## 1. Test Environment & Conditions
