@@ -11,7 +11,6 @@ Mozilla's real-world JavaScript workload benchmark measuring extreme execution l
 ## 📺 Verification Video
 * **YouTube:** [5700X: Win11 Test #3 Kraken 1.1 Browserbench Score - OS Optimized](https://youtu.be/hnCtnWcBLo0)
 * **Direct URL:** https://youtu.be/hnCtnWcBLo0
-* **Test Date:** October 26, 2026
 
 ## 📊 Overall Benchmark Results
 
