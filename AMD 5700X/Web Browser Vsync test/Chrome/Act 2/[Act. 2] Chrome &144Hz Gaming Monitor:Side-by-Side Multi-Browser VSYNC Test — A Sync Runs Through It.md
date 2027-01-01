@@ -1,4 +1,4 @@
-https://youtu.be/Rkxsj6h77po
+
 
 > **Verification and Documentation Notice**
 > This document is a quantitative synchronization archive based on a **one-take, unedited video recording**. The primary verification standard for all telemetry, pacing graphs, and frame timing is the official YouTube video release linked below.
@@ -12,8 +12,7 @@ https://youtu.be/Rkxsj6h77po
 * **Primary Verification Video:** [[Act. 2] Chrome &144Hz Gaming Monitor:Side-by-Side Multi-Browser VSYNC Test — A Sync Runs Through It](https://youtu.be/Rkxsj6h77po)
 * **Prerequisite Reference:** [Act. 1 — San FranSYNCo](https://youtu.be/0EmuX_i5A9I)
 * **Verification Tool:** [vsynctester.com](https://vsynctester.com "vsynctester.com VSYNC synchronization tester") (Credit to Jerry Jongerius)
-* **Test Scenario:** **Concurrent Multi-Window 144Hz VSYNC Lock** (Side-by-Side Execution) https://youtu.be/Rkxsj6h77po
-
+* **Test Scenario:** **Concurrent Multi-Window 144Hz VSYNC Lock** (Side-by-Side Execution) 
 ---
 
 ## 1. Test Environment & Conditions
