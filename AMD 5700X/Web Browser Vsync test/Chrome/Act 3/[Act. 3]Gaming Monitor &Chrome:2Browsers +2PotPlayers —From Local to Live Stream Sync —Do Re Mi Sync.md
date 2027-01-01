@@ -1,4 +1,4 @@
-https://youtu.be/eqRrd3gNh2s
+
 
 > **Verification and Documentation Notice**
 > This document is a quantitative synchronization archive based on a **one-take, unedited video recording**. The primary verification standard for all telemetry, pacing graphs, and frame timing is the official YouTube video release linked below.
@@ -9,7 +9,7 @@ https://youtu.be/eqRrd3gNh2s
 * **Prerequisite Reference:** [Act. 1 — San FranSYNCo](https://youtu.be/0EmuX_i5A9I)
 * **Verification Tool:** [vsynctester.com](https://vsynctester.com "vsynctester.com VSYNC synchronization tester") (Credit to Jerry Jongerius)
 * **Test Scenario:** **4-Quadrant Concurrent Media & Live Stream Switching at 144Hz**
-https://youtu.be/eqRrd3gNh2s
+
 ---
 
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/eda556fc-bed4-4012-8113-eeefdaec27e6" />
