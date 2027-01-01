@@ -4,7 +4,7 @@
 # Act. 4: 1-Hour Continuous 144Hz VSYNC Endurance Test (4K YouTube + Vsynctester + AIMP2) — Gentle Sync: Radio Station
 
 * **Primary Verification Video:** [[Act. 4] GamingMonitor & Chrome: 1-Hour 4K YouTube + Vsynctester +AIMP2 =Gentle Sync: Radio Station](https://youtu.be/loLIWeyfHEc)
-* **Prerequisite Reference:** [Act. 1 — San FranSYNCo](https://youtu.be)
+* **Prerequisite Reference:** [Act. 1 — San FranSYNCo](https://youtu.be/0EmuX_i5A9I)
 * **Verification Tool:** [vsynctester.com](https://vsynctester.com "vsynctester.com VSYNC synchronization tester") (Credit to Jerry Jongerius)
 * **Test Scenario:** **1-Hour Continuous Multi-Media & Audio Playback at 144Hz** (2 Total Dropped Frames across 1 Hour)
 
