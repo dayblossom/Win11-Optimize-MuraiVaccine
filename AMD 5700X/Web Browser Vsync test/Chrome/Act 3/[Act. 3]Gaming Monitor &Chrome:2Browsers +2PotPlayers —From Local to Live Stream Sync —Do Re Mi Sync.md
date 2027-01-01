@@ -12,8 +12,7 @@ https://youtu.be/eqRrd3gNh2s
 https://youtu.be/eqRrd3gNh2s
 ---
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/3269a0b0-f26c-4c53-8c89-b40fd33111e7" />
-
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/eda556fc-bed4-4012-8113-eeefdaec27e6" />
 
 ## 1. Test Environment & Conditions
 
