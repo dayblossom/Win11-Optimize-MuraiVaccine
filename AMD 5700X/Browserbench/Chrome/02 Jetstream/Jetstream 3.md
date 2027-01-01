@@ -10,7 +10,6 @@ JavaScript and WebAssembly benchmark evaluating sustained heavy-push execution s
 
 ## 📺 Verification Video
 * **YouTube:** [5700X: Win11 Test #2 JetStream 3 Browserbench Score - OS Optimized] https://www.youtube.com/watch?v=T5HBXtOrqzE
-* **Test Date:** October 26, 2026
 
 ## 📊 Overall Benchmark Results
 
