@@ -5,7 +5,7 @@
 Browser-based multi-core raytracing and CPU full-load benchmark recorded in an unedited one-take session to evaluate sustained multi-threaded performance and OS responsiveness.
 
 ## 📺 Verification Video
-* **YouTube:** [AMD Ryzen 7 5700X SilverBench Score (P72168
+* **YouTube:** [AMD Ryzen 7 5700X SilverBench Score (P72168)
 https://www.youtube.com/watch?v=viQYNuse_oY
 
 ## 📊 Benchmark Results
