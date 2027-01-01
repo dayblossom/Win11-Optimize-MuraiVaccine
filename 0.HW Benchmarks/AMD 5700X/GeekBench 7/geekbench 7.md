@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=nP4YT6IxIsc
 Following previous browser benchmarks, this test evaluates raw hardware performance and OS optimization using **Geekbench 7.1.0 (Portable)** for Windows AVX2 to ensure zero system footprint.
 
 ## 📺 Verification Video
-* **YouTube:** [AMD Ryzen 7 5700X Geekbench 7 (7.1.0) Score](https://youtu.be)
+* **YouTube:** [AMD Ryzen 7 5700X Geekbench 7 (7.1.0) Score https://www.youtube.com/watch?v=nP4YT6IxIsc
 * **Test Date:** November 10, 2026 (`Valid`)
 
 ## 📊 Overall Benchmark Results
