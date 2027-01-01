@@ -11,7 +11,6 @@ Browser responsiveness benchmark documenting real-world web application performa
 ## 📺 Verification Video
 * **YouTube:** [Ryzen 7 5700X: Speedometer 3.1 Run (28.32)]
 * https://youtu.be/KQku_MUiUW0
-* **Test Date:** October 26, 2026
 
 ## 📊 Benchmark Results
 
