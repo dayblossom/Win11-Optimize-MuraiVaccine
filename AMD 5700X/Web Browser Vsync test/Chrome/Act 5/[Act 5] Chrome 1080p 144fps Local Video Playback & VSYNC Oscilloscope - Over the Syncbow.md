@@ -5,12 +5,12 @@ https://youtu.be/AayrT5qz8qc
 
 # Act. 5: Native 1080p 144fps Local Browser Video Playback & VSYNC Oscilloscope — Over the Syncbow
 
-* **Primary Verification Video:** [[Act 5] Chrome 1080p 144fps Local Video Playback & VSYNC Oscilloscope - Over the Syncbow](https://youtu.be/AayrT5qz8qc)
+* **Primary Verification Video:** [[Act 5] Chrome 1080p 144fps Local Video Playback & VSYNC Oscilloscope - Over the Syncbow][(https://youtu.be/AayrT5qz8qc)](https://youtu.be/AayrT5qz8qc)
 * **Original 144fps Sample Release:** [GitHub Release `5700x-act5` (Includes 144fps Original MP4)](https://github.com/dayblossom/Win11-Optimize-MuraiVaccine/releases/tag/5700x-act5)
 * **Prerequisite Reference:** [Act. 1 — San FranSYNCo](https://youtu.be/0EmuX_i5A9I)
 * **Verification Tool:** [vsynctester.com](https://vsynctester.com "vsynctester.com VSYNC synchronization tester") (Credit to Jerry Jongerius)
 * **Test Scenario:** **Concurrent 1080p 144fps Local Video Playback + 144Hz VSYNC Oscilloscope**
-https://youtu.be/AayrT5qz8qc
+
 ---
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/c5d4ebf2-c8ed-43a5-804a-3c48cb38e6a0" />
 
