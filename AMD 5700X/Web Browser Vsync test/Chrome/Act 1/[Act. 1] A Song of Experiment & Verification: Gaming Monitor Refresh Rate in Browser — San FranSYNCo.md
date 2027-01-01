@@ -1,6 +1,9 @@
 > **Verification and Documentation Notice**
 > This document is a quantitative synchronization archive based on a **one-take, unedited video recording**. The primary verification standard for all telemetry, pacing graphs, and frame timing is the official YouTube video release linked below.
 
+<img width="916" height="612" alt="image" src="https://github.com/user-attachments/assets/0f38b1d0-a6ec-4dfb-b2ab-4cab59b1c9fa" />
+
+
 # Act. 1: Gaming Monitor Refresh Rate & VSYNC Flatline Verification — San FranSYNCo
 
 * **Primary Verification Video:** [[Act. 1] A Song of Experiment & Verification: Gaming Monitor Refresh Rate in Browser — San FranSYNCo](https://youtu.be/0EmuX_i5A9I)
