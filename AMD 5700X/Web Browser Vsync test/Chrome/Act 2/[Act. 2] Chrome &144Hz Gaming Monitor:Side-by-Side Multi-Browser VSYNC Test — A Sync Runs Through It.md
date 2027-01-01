@@ -1,7 +1,8 @@
 > **Verification and Documentation Notice**
 > This document is a quantitative synchronization archive based on a **one-take, unedited video recording**. The primary verification standard for all telemetry, pacing graphs, and frame timing is the official YouTube video release linked below.
 >
-> <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/dbafc319-1130-4fca-920c-be134f2c8df2" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/96d659da-de3b-43ce-b3bd-6392bafdfd14" />
+
 
 
 # Act. 2: Side-by-Side Multi-Browser 144Hz VSYNC Synchronization — A Sync Runs Through It
