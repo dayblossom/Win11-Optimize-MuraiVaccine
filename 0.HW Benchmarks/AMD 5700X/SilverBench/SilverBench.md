@@ -1,5 +1,10 @@
-
-
+> [!NOTE]
+> **Verification & Documentation Notice**
+> * The YouTube link below is recorded in an **unedited, one-take** format.
+> * The text below is an adapted version of the original YouTube video description, so certain details may have been added or omitted.
+> * Because locating original raw files can be difficult, minor discrepancies in detailed figures may occasionally occur. **The linked YouTube video always serves as the primary source of truth.**
+>
+> 
 # AMD Ryzen 7 5700X - SilverBench Multicore Benchmark
 
 Browser-based multi-core raytracing and CPU full-load benchmark recorded in an unedited one-take session to evaluate sustained multi-threaded performance and OS responsiveness.
