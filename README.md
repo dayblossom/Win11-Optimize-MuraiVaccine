@@ -127,6 +127,7 @@ These are the personal test categories and results currently documented or plann
   - **Multi-Workload:** 4K AV1 YouTube (`3,168 frames`, `5 drops`) + 1080p 144fps Local Loop + RunCell WebGL Fluid + NohBoard OSD
 - **Screenshot:**
   <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/a6d04079-6256-4fc4-b910-991a10157f21" />
+https://www.youtube.com/watch?v=GkOkawCSfG4
 
 </details>
 
