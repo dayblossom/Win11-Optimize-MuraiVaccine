@@ -128,7 +128,7 @@ These are the personal test categories and results currently documented or plann
 - **Screenshot:**
   <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/a6d04079-6256-4fc4-b910-991a10157f21" />
 https://www.youtube.com/watch?v=GkOkawCSfG4
-
+Note (Jan 2, 2027, 07:39 AM EST): I had already uploaded the video to YouTube, and I just realized I forgot to add the link here on GitHub until now. My mistake!
 </details>
 
 ## Upcoming Updates
