@@ -1,3 +1,6 @@
+Note (Jan 2, 2027, 07:39 AM EST): I had already uploaded the video to YouTube, and I just realized I forgot to add the link here on GitHub until now. My mistake!
+https://www.youtube.com/watch?v=GkOkawCSfG4
+
 # [Act 6] Comprehensive Multi-Workload Verification
 
 <img width="2560" height="1440" alt="111" src="https://github.com/user-attachments/assets/6c984ced-7eab-4d15-8309-9e3cfaa13ba9" />
